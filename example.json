@@ -1,0 +1,16 @@
+{
+  "url": "https://example.com/listing?unit=7&utm_source=old#tour",
+  "campaign": "Winter Open House",
+  "links": [
+    {
+      "source": "Instagram",
+      "medium": "organic social",
+      "content": "tour A"
+    },
+    {
+      "source": "Newsletter",
+      "medium": "email",
+      "content": "hero"
+    }
+  ]
+}
